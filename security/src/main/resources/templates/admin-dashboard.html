@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Admin</title>
+    <style>
+        body { font-family: sans-serif; background: #f0f4f8; margin: 0; }
+        .nav { background: #1a237e; color: white; padding: 15px; display: flex; justify-content: space-between; }
+        .nav a { color: white; text-decoration: none; border: 1px solid white; padding: 5px 10px; border-radius: 4px; }
+        .container { padding: 40px; text-align: center; }
+        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-top: 5px solid #1a237e; }
+    </style>
+</head>
+<body>
+<div class="nav">
+    <span>ADMIN PANEL</span>
+    <a th:href="@{/logout}">Déconnexion</a>
+</div>
+<div class="container">
+    <div class="card">
+        <h2>Bienvenue, Administrateur</h2>
+        <p>Gestion des paramètres et des utilisateurs.</p>
+    </div>
+</div>
+</body>
+</html>
