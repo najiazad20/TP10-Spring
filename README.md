@@ -50,6 +50,10 @@
 
 <img width="1899" height="801" alt="Capture d&#39;écran 2026-03-24 193204" src="https://github.com/user-attachments/assets/ce5c3209-21cf-4258-b368-7e17068e4d73" />
 
+## la structure du Projet :
+
+<img width="471" height="827" alt="image" src="https://github.com/user-attachments/assets/0dde595b-6f0f-482c-939c-03fb391cafc5" />
+
 
 
 
